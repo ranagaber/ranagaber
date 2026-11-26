@@ -1,6 +1,6 @@
 # Hey, I’m Rana!
 
-I work on dialectal Arabic, vision-language models, and educational AI.
+I work on Grammatical Error Correction (GEC) and dialectal Arabic.
 
 ---
 ### Currently
